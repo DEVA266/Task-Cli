@@ -4,6 +4,8 @@ A simple Command Line Interface (CLI) application built with Go for tracking and
 
 This project allows users to create, update, delete, and manage tasks directly from the terminal. Tasks are stored locally in a JSON file, making the application lightweight and easy to use.
 
+> Project Challenge: https://roadmap.sh/projects/task-tracker
+
 ## Features
 
 * Add new tasks
